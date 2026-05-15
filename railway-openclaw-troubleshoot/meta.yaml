@@ -1,0 +1,10 @@
+name: railway-openclaw-troubleshoot
+title: Railway with OpenClaw トラブルシューティング
+description: >
+  Railway上にデプロイされたOpenClawの接続・起動トラブルシューティング。
+  gatewayが起動しない、ポート占有(EADDRINUSE)、lsof/fuser not found、
+  TIME_WAIT、device pairing required、disconnected (1000)、
+  接続後即切断、モデル設定が反映されない、Slackメンションが届かない、
+  scope upgrade pending approval、などRailway+OpenClaw固有の問題に対応する。
+  ユーザーがRailway上のOpenClaw、openclaw gateway、ws://127.0.0.1:18789、
+  ペアリング、コンテナ内のopenclawなどに言及した時に使用すること。
